@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <nav class="side-menu">
+    <div class="menu-item">
+        <a href="index.html">首頁概覽</a>
+    </div>
+    <div class="menu-item"> 
+        <a href="#">服務項目</a>
+    </div>
+    <div class="menu-item">
+        <a href="#">作品展示</a>
+    </div>
+    <div class="menu-item">
+        <a href="#">聯絡我們</a>
+    </div> 
+    <div class="menu-item">
+        <a id="alertBtn" href="#" >彈出警告視窗</a>
+        <div class="menu-item">
+            <button id="magicBtn">彈出警告視窗按鈕</button>
+        </div>
+    </div>
+</nav>   
+</body>
+<script>
+    document.getElementById('magicBtn').addEventListener('click',function(){alert("幹幹幹幹幹幹幹")})
+    document.getElementById('alertBtn').addEventListener('click',function(){alert("哈哈ㄏ哈 哈哈哈")})
+</script>
+</html>

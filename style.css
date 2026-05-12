@@ -1,0 +1,109 @@
+/* --- 文字樣式 (Text Styles) --- */
+.a1 {
+  color: #3b82f6;        /* 柔和電光藍 */
+  font-size: 30px; 
+  font-weight: 900; 
+}
+
+.a2 {
+  color: #f59e0b;        /* 琥珀金：比純金色更具質感 */
+  font-size: 100px; 
+  font-weight: 900; 
+  text-shadow: 2px 2px 10px rgba(245, 158, 11, 0.3); /* 增加微光感 */
+}
+
+/* --- 圖片樣式 (Dog Images) --- */
+.dog-img1 {
+  width: 500px; 
+  height: 600px;
+  /* 改用冷調淡紫色與青色陰影，營造極光般的高級感 */
+  box-shadow: 0px 10px 30px 0px rgba(99, 102, 241, 0.3), 
+              0px 0px 60px 0px rgba(45, 212, 191, 0.1); 
+  /* 圓角：維持不規則橢圓感，但更平滑 */
+  border-radius: 30px 100px 30px 100px;
+  object-fit: cover; /* 確保圖片縮放不變形 */
+}
+
+.dog-img2 {
+  width: 900px; 
+  height: 500px; 
+  /* 柔和的中性深陰影，讓圖片更有浮雕立體感 */
+  box-shadow: 15px 15px 35px -5px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+}
+
+/* --- 測試連結的各種狀態 (Link States) --- */
+.test-link:link {
+  color: #64748b;                /* 初始狀態：質感板岩灰 */
+  text-decoration: none; 
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); /* 更流暢的貝氏曲線動畫 */
+  background-color: #f1f5f9;     /* 極淺灰底色，乾淨清爽 */
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.test-link:visited {
+  color: #94a3b8;                /* 點擊過後的狀態：淡灰色 */
+}
+
+.test-link:hover {
+  color: #ffffff;                /* 滑鼠懸停：文字轉純白 */
+  text-decoration: none;
+  background-color: #3b82f6;     /* 背景轉為明亮藍 */
+}
+
+.test-link:active {
+  color: #ffffff;
+  background-color: #1d4ed8;     /* 點擊瞬間：深藍色回饋 */
+}
+
+/* --- 正方形/長條動畫 (Cube Animation) --- */
+.cube {
+  background-color: #10b981;     /* 翡翠綠：取代原本的土黃色 */
+  width: 300px;
+  height: 10px; 
+  transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1); /* 帶有彈性的動畫 */
+  border: none;                  /* 移除生硬黑邊 */
+  border-radius: 5px;            /* 稍微圓角化 */
+}
+
+.cube:hover {
+  /* 懸停時：旋轉 90 度並放大 3 倍，並呈現發光感 */
+  transform: rotate(90deg) scale(3);
+  background-color: #34d399;
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.4);
+}
+
+/* --- 側邊選單樣式 (Side Menu) --- */
+.side-menu {
+  width: 90%;
+  background-color: #182c5a;     /* 午夜深藍背景 */
+  border-radius: 16px;           /* 更現代的大圓角 */
+  display: flex;
+  padding: 10px;                 /* 增加內邊距 */
+}
+
+/* 選單內的連結預設外觀 */
+.menu-item a {
+  color: #f8fafc;                /* 近純白文字 */
+  text-decoration: none;
+  background-color: rgba(255, 255, 255, 0.05);  /* 半透明質感的深色底 */
+  border-radius: 8px;
+  padding: 12px 24px;
+  display: inline-block;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1); /* 微弱的邊框線 */
+}
+
+/* 選單內的連結懸停效果 */
+.menu-item a:hover {
+  background-color: #fbbf24;     /* 懸停變為活潑的亮金色 */
+  color: #0f172a;                /* 文字轉為深色對比 */
+  transform: translateY(-5px);   /* 改為向上微浮，更符合 UI 心理學 */
+  box-shadow: 0 10px 15px -3px rgba(251, 191, 36, 0.3); /* 金色發光陰影 */
+}
+
+/* 選單項目的外邊距 */
+.menu-item {
+  margin: 15px;                  /* 縮小間距讓配置更緊湊 */
+}
